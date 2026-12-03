@@ -13,7 +13,7 @@ Longyi 的个人 Claude Code 技能市场（marketplace）。把仓库推到 Git
 | `project-retrospective` | 把做完的项目反向蒸馏成个人知识资产与简历素材：提炼架构决策、技术原理与实现难点，按「事实→机制→决策→可迁移经验」四层阶梯抽象，用代码与 git 证据核验每条主张，产出知识复盘 / 机读 experience.yml / STAR 简历条目 / 面试问答四件套，并可跨项目汇总成技术画像与简历初稿。 |
 | `claude-env-guard` | 跨平台（Windows / macOS / Linux）Claude 防风控环境隔离与一键守护工具（升级替代 `claude-anti-ban`）：自动解析 Clash 配置与 HTTP / Named Pipe 控制接口、锁定固定静态出口节点并注入 Core / Persona KYC / 支付 / Turnstile / Arkose / 遥测与 Fake-IP 规则、双探针校验 `ipinfo` 与 `claude.ai` 边缘出口、对齐真实系统时区、隔离 Chrome Profile 防泄漏加固、接管 CLI OAuth 隔离浏览器，并支持 `reset-account` 安全清除历史账号/风控缓存同时严格保留项目记忆。 |
 | `market-news-brief` | 全球经济新闻总结 + 市场分析：按指定时间窗口（默认近 7 天，可指定一天 / 一个月 / 任意日期）联网检索中美俄欧日等主要经济体的市场新闻、政策变动、发展方向与重大自然灾害，产出客观中立的新闻摘要；再以市场分析经理的视角用三层思维拆解因果链（如通胀上行为何股指反而下跌）、讲清市场原理与周期位置、分析必然 / 大概率的传导影响、梳理情绪驱动下的防御策略及其反向视角，不含个股推荐与买卖建议，渲染为统一的 HTML 报告。 |
-| `prompt-architect` | 智能提示词架构师与合规可用性优化器（v1.2.0）：采用大脑与本机挂载记忆库解耦架构，通过难度分级追问与靶向文件锚定，将简短需求、软件开发、系统移植、生活规划或存量提示词转化为高精确度、省 Token 且对下游执行 Agent 高可用、不误触安全识别机制的结构化提示词，坚持「功能零阉割、表达工程化」原则。 |
+| `prompt-architect` | 智能提示词架构师与合规可用性优化器（v1.3.0）：采用大脑与本机挂载记忆库解耦架构，通过难度分级追问、防深度读取分层检索优化（小文件直读提炼、大文档/知识库/设计稿 MCP 委派下游按需深读决策）与靶向文件锚定，将简短需求、软件开发、系统移植、技能创建、生活规划或存量提示词转化为高精确度、省 Token 且对下游执行 Agent 高可用、不误触安全识别机制的结构化提示词，坚持「功能零阉割、表达工程化」原则。 |
 
 ## 一、首次发布（只需做一次）
 
@@ -161,9 +161,10 @@ longyi-skills/
 │   │       └── report-schema.md       # 报告数据 JSON 字段规范
 │   └── prompt-architect/
 │       ├── .claude-plugin/
-│       │   └── plugin.json        # 插件清单（v1.2.0）
-│       ├── SKILL.md               # 技能主体：脑体解耦记忆挂载 + 难度分级追问 + 合规保真双检
+│       │   └── plugin.json        # 插件清单（v1.3.0）
+│       ├── SKILL.md               # 技能主体：脑体解耦记忆挂载 + 防深度读取分层检索 + 难度分级追问 + 合规保真双检
 │       ├── domains/               # 领域专属追问维度与提示词模板
+│       │   ├── skill-creation.md
 │       │   ├── software-dev.md
 │       │   ├── system-arch.md
 │       │   └── travel-life.md
@@ -172,6 +173,7 @@ longyi-skills/
 │       │   └── life-preferences.md
 │       └── references/            # 按需加载协议规范
 │           ├── memory-protocol.md             # 宿主机记忆库挂载与「四记四不记」协议
+│           ├── retrieval-budget-strategy.md   # 防深度读取与分层检索委派策略（小源直读提炼 / 大源委派下游）
 │           └── compliance-and-usability.md    # 去敏不阉割：合规可用性与功能保真协议
 └── README.md
 ```

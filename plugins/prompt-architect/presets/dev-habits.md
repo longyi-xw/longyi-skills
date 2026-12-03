@@ -5,6 +5,7 @@ Use these presets when generating prompts for software development, debugging, U
 ## 1. Token Efficiency & Context Pinning (省 Token 与防盲搜约束)
 
 - **Targeted File Reading (`[靶向读取]`)**: Explicitly list the target directories and files to read first. Forbid full-repository scanning when fixing localized bugs or optimizing specific views.
+- **On-Demand Progressive Retrieval (`[分层按需检索]`)**: For heavy external sources (MasterGo/Figma design MCPs, multi-sheet online docs, knowledge bases, large API specs, or multi-file doc folders), instruct the downstream agent to fetch index/metadata first and deep-read only task-relevant frames, chapters, or endpoints to drive implementation decisions—never dump entire external sources upfront.
 - **Incremental Code Review (`[增量代码审查]`)**: Perform code review and lint checks only on modified files and their direct dependents. Do not re-review unchanged modules across the entire project.
 - **Context Compaction (`[上下文管理]`)**: Allow `/compact` when context grows large, and store agent planning/memory docs in git-ignored local folders so they do not pollute team repositories.
 
