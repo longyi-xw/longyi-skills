@@ -1,0 +1,18 @@
+{
+  "name": "system-architect",
+  "version": "1.0.0",
+  "description": "以高级系统架构师视角，承接项目构思、完整需求（兼容 requirement-analysis 产出的 REQUIREMENT_ANALYSIS.md）或已有项目雏形，通过 L1/L2/L3 复杂度分级与约束驱动设计完成系统架构拍板与 ADR 沉淀；冻结后可搭建经实测验证的 Walking Skeleton 项目骨架，或联动 prompt-architect 输出面向下游执行 Agent 的实操提示词。",
+  "author": {
+    "name": "Longyi"
+  },
+  "keywords": [
+    "system-architect",
+    "architecture",
+    "c4-model",
+    "adr",
+    "walking-skeleton",
+    "scaffolding",
+    "system-design",
+    "technical-design"
+  ]
+}

@@ -52,6 +52,12 @@
       "source": "./plugins/prompt-architect",
       "description": "智能提示词架构师与合规可用性优化器（v1.3.0）：采用大脑（技能逻辑）与身体（本机挂载记忆库）解耦架构，通过难度分级追问、防深度读取分层检索优化（小文件直读提炼、大文档/知识库/设计稿 MCP 委派下游按需深读决策）与靶向文件锚定，将简短需求、软件开发任务、系统架构、技能创建、生活规划或存量提示词转化为高精确度、省 Token 且对下游执行 Agent 高可用、不误触安全护栏的结构化提示词，坚持“功能零阉割、表达工程化”保真原则。",
       "category": "development"
+    },
+    {
+      "name": "system-architect",
+      "source": "./plugins/system-architect",
+      "description": "高级系统架构师与项目骨架搭建技能：承接项目基础构思、完整需求文档（兼容 requirement-analysis 产出的 REQUIREMENT_ANALYSIS.md）或已有项目雏形，通过 L1/L2/L3 复杂度分级与约束驱动设计引导用户完成系统边界、领域与数据建模、模块划分、技术选型权衡（ADR）、性能/安全/可观测/测试/部署等全流程架构设计；冻结后可搭建经实测验证的可运行项目骨架（Walking Skeleton），或联动 prompt-architect 生成面向下游执行 Agent 的实操提示词。",
+      "category": "development"
     }
   ]
 }
